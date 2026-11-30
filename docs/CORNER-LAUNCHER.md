@@ -1,4 +1,4 @@
-# Corner launcher (unreleased)
+# Corner launcher (0.7.0)
 
 Under **Customize**, enable **Corner launcher** to show a small FishNet icon above the taskbar. It is off by default. One click restores the existing player window. The icon remains available while minimized and closes with FishNet. Playback behavior and startup preferences are unchanged.
 
