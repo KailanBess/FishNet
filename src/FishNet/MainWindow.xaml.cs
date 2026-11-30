@@ -11,6 +11,7 @@ public sealed partial class MainWindow : Window
     private readonly MediaPlayer player = new() { AutoPlay = false };
     private MediaSource? source;
     private bool closed;
+    private CornerLauncher? cornerLauncher;
 
     public MainWindow()
     {

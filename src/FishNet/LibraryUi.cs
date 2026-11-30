@@ -19,6 +19,9 @@ public sealed partial class MainWindow
         await InitializeAudioOutput();
         if (closed) return;
         appearance.Load(); ApplyAppearance();
+        cornerLauncher = new CornerLauncher(this, ProfilePaths.DataDirectory,
+            Path.Combine(AppContext.BaseDirectory, "Assets", "FishNet.ico"), 2, ShowError);
+        AppearanceBody.Children.Add(cornerLauncher.Editor());
         AppearanceBody.Children.Add(appearance.Editor(() => { ApplyAppearance(); RenderLibrary(); RenderMedia(); }, ShowError));
         await library.LoadAsync();
         LoadQueue();
